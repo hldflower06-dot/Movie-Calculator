@@ -1,0 +1,21 @@
+
+body { background-color: #697a89;}
+
+h2 {color: rgb(43, 47, 77);
+   font-size: 48px;}
+
+img{ width: 110px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.CardContainer{ display: flex;
+             gap: 18px;}
+
+.tick { display: none;}
+
+
+
+#DatePicker{ width: 50%;
+              padding: 12px;
+            font-size: 2rem;}

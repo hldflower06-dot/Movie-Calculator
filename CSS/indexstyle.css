@@ -1,0 +1,26 @@
+
+
+body { background-color: rgb(119, 137, 144);}
+
+.Popcorn {display: block;
+          width: 40%; height:auto;
+          margin: 0 auto;
+         }
+
+h1 {text-align: center;
+    color: rgb(55, 49, 85);
+     font-size: 4rem;
+    margin-top: 1%;}
+
+.Book-btn { display: block;
+           width: fit-content;
+           margin: 0 auto;
+         padding: 12px 24px;
+        color:rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 25px;
+   background-color: rgb(200, 43, 43);} 
+
+p { color:azure; 
+    text-align:center;}
+.P2 { margin-top: 10%;}

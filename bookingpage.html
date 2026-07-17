@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <title> Movie Calculator</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="CSS/bookingstyle.css">
+
+</head>
+
+<body>
+
+<section id="SelectMovie"> 
+    <h2 class="Head1"> Pick a Showing </h2>
+
+    
+    <div class="CardContainer">
+     <div class="MovieCard"> 
+        <span class="tick"> &#10003; </span>  
+    <img src="Assets/O26.jpg" id="O26">
+    <h3> Obsession (2026)</h3>
+    </div>
+
+    <div class="MovieCard">
+     <span class="tick"> &#10003; </span>
+    <img src="Assets/M25.jpg" id="M25">
+    <h3> Minions (2025) </h3>
+    </div>
+
+    <div class="MovieCard">
+        <span class="tick"> &#10003; </span>
+    <img src="Assets/CB05.jpg" id="CB05">
+    <h3> Corpse Bride (2005) </h3>
+    </div>
+
+    </div>
+</section>
+
+
+
+<section id="SelectDate">
+    <h2 class="Head2"> Pick a Date </h2>
+    <input type="date" id="DatePicker">
+</section>
+
+
+
+<section class="SelectTicket">
+       <h2 class="Head3"> Tickets </h2>
+ 
+       <div class="TicketType">
+       <p> Adult</p>
+
+       <button class="minus">-</button> 
+       <span class="count">0</span>
+       <button class="plus">+</button>
+       </div>
+
+       <div class="TicketType">
+       <p> Child</p>
+
+       <button class="minus">-</button> 
+       <span class="count">0</span>
+       <button class="plus">+</button>
+       </div>
+     
+</section>
+
+
+
+<div id="Total">
+    <input type="text" placeholder="Enter your discount code" id="DiscountInput">
+    <button id="Apply-btn"> Apply Discount </button>
+    <p> Total: $0.00 </p>
+</div>
+
+
+
+<button id="Confirm-btn"> Confirm </button> 
+ <a id="Cancel-btn" href="index.html"> Cancel Order</a>
+
+</body>
+
+    </html>
